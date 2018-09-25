@@ -21,3 +21,7 @@ Phoenixは、ディレクトリ構造とアプリケーションに必要なす�
 
 ```$  mix ecto.create The database for Hello.Repo has been created ```
 
+サーバーを起動してみる。
+
+``` $ mix phx.server ```
+
